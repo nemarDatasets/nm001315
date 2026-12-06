@@ -1,2 +1,5 @@
+1.0.1 2026-12-06
+  - Set SourceDatasets[0].URL to https://doi.org/10.5061/dryad.02v6wwq6b and aligned Authors to DataCite creators.
+
 1.0.0 2026-12-06
   - Initial BIDS derivative conversion from Dryad doi:10.5061/dryad.02v6wwq6b (v5) LMRM SPM12 EEG.

@@ -4,9 +4,11 @@
   "DatasetType": "derivative",
   "License": "CC0-1.0",
   "Authors": [
-    "Yiu Hong Lui",
-    "Jill X. O'Reilly",
-    "Christopher Summerfield"
+    "Maria Ruesseler",
+    "Lilian Weber",
+    "Tom Marshall",
+    "Jill O'Reilly",
+    "Laurence Hunt"
   ],
   "HowToAcknowledge": "Please cite the source dataset (doi:10.5061/dryad.02v6wwq6b) and associated publication (doi:10.7554/eLife.82823).",
   "ReferencesAndLinks": [
@@ -15,7 +17,7 @@
   "DatasetDOI": "doi:10.5061/dryad.02v6wwq6b",
   "SourceDatasets": [
     {
-      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.02v6wwq6b",
+      "URL": "https://doi.org/10.5061/dryad.02v6wwq6b",
       "Version": "5"
     }
   ],
@@ -27,5 +29,5 @@
   "EthicsApprovals": [
     "Human subjects: All participants gave written consent prior to taking part in the study. The study was approved by the University of Oxford local ethics committee (CUREC R60298)."
   ],
-  "Version": "1.0.0"
+  "Version": "1.0.1"
 }
