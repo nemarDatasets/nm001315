@@ -1,0 +1,15 @@
+{
+  "participant_id": {
+    "Description": "Participant identifier matching upstream subNNN directory"
+  },
+  "sex": {
+    "Description": "Biological sex from participantInfo.xlsx",
+    "Levels": {
+      "F": "Female",
+      "M": "Male"
+    }
+  },
+  "upstream_note": {
+    "Description": "Participant note from upstream participantInfo.xlsx (or n/a)"
+  }
+}

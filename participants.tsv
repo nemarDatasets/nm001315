@@ -1,0 +1,34 @@
+participant_id	sex	upstream_note
+sub-016	F	n/a
+sub-018	M	n/a
+sub-019	F	n/a
+sub-020	F	n/a
+sub-021	M	n/a
+sub-024	F	n/a
+sub-026	M	n/a
+sub-027	F	n/a
+sub-028	F	n/a
+sub-029	M	n/a
+sub-031	F	n/a
+sub-033	F	n/a
+sub-034	M	n/a
+sub-035	M	n/a
+sub-039	M	bad channel - only taken out for now because not enough time to fix after new pre processing with Lilian - spatial confound map of eyeblinks told us that there are bad channels
+sub-040	M	session mix up: behavioural/stim/session = 1 2 3 4 5 6, EEG/eye: 6 2 3 4 5 1; bad channel - only taken out for now because not enough time to fix after new pre processing with Lilian - spatial confound map of eyeblinks told us that there are bad channels
+sub-041	M	bad channel - only taken out for now because not enough time to fix after new pre processing with Lilian - spatial confound map of eyeblinks told us that there are bad channels
+sub-042	F	n/a
+sub-043	F	n/a
+sub-047	F	session 4 something went wrong here and it had to be excluded in analysis, part of block missed for some reason
+sub-050	M	n/a
+sub-051	F	n/a
+sub-052	F	n/a
+sub-054	F	n/a
+sub-055	F	n/a
+sub-057	M	n/a
+sub-058	F	n/a
+sub-062	M	n/a
+sub-063	M	n/a
+sub-064	F	n/a
+sub-066	F	n/a
+sub-068	M	n/a
+sub-070	M	n/a

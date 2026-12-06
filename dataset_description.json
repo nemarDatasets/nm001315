@@ -1,0 +1,31 @@
+{
+  "Name": "LMRM preprocessed EEG for perceptual decision-making (Lui et al., eLife 2023)",
+  "BIDSVersion": "1.9.0",
+  "DatasetType": "derivative",
+  "License": "CC0-1.0",
+  "Authors": [
+    "Yiu Hong Lui",
+    "Jill X. O'Reilly",
+    "Christopher Summerfield"
+  ],
+  "HowToAcknowledge": "Please cite the source dataset (doi:10.5061/dryad.02v6wwq6b) and associated publication (doi:10.7554/eLife.82823).",
+  "ReferencesAndLinks": [
+    "https://doi.org/10.7554/eLife.82823"
+  ],
+  "DatasetDOI": "doi:10.5061/dryad.02v6wwq6b",
+  "SourceDatasets": [
+    {
+      "URL": "https://datadryad.org/dataset/doi:10.5061/dryad.02v6wwq6b",
+      "Version": "5"
+    }
+  ],
+  "GeneratedBy": [
+    {
+      "Name": "SPM12 (upstream LMRM) + nemar-digestion-framework (build_dryad_02v6wwq6b.py)"
+    }
+  ],
+  "EthicsApprovals": [
+    "Human subjects: All participants gave written consent prior to taking part in the study. The study was approved by the University of Oxford local ethics committee (CUREC R60298)."
+  ],
+  "Version": "1.0.0"
+}

@@ -1,0 +1,11 @@
+{
+  "TaskName": "decisionmaking",
+  "TaskDescription": "Visual perceptual decision-making task with continuous evidence accumulation and occasional reward/response trials",
+  "SamplingFrequency": 100.0,
+  "PowerLineFrequency": 50.0,
+  "EEGReference": "Left/right mastoid average (LMRM)",
+  "SoftwareFilters": "n/a",
+  "RecordingType": "continuous",
+  "EEGChannelCount": 62,
+  "EOGChannelCount": 2
+}

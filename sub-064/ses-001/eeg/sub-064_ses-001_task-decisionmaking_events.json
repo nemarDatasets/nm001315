@@ -1,0 +1,8 @@
+{
+  "trial_type": {
+    "Description": "SPM12 D.trials.events type"
+  },
+  "value": {
+    "Description": "Trigger or event code from SPM12 D.trials.events"
+  }
+}
