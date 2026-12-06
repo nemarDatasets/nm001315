@@ -1,0 +1,78 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Yiu Hong Lui": {},
+    "Jill X. O'Reilly": {},
+    "Christopher Summerfield": {}
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5061/dryad.02v6wwq6b",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "10.7554/eLife.82823",
+      "identifier_type": "DOI",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001315",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001315",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "LMRM preprocessed EEG for perceptual decision-making (Lui et al., eLife 2023)",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "6.74 GB (396 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "Preprocessed EEG recordings from a perceptual decision-making study in dynamic, continuously evolving environments, converted to BIDS derivatives. The data comprise 197 recordings from 33 participants, downsampled to 100 Hz and re-referenced to the average of the left and right mastoids. Each recording has 62 EEG channels and 2 EOG channels. The source data are from Dryad and are described in an eLife publication.",
+  "methods_description": "Upstream SPM12 recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They were then converted losslessly to BrainVision float32 format in BIDS. The 62 EEG channels include C4_C3_LRP, and the 2 EOG channels (VEOG, HEOG) are in microvolts.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "perceptual decision-making"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+    },
+    {
+      "term": "preprocessed data"
+    },
+    {
+      "term": "mastoid reference"
+    }
+  ],
+  "source_hash": "6bd2337cc9435dff6318ee9e91d316ff9411ae691c2142acfb4e61daa051e4ff"
+}
