@@ -1,11 +1,67 @@
 {
   "version": "2.0",
-  "pipeline_stage": "validated",
+  "pipeline_stage": "enriched",
+  "title": "LMRM preprocessed EEG for perceptual decision-making (Lui et al., eLife 2023)",
+  "description": "Preprocessed EEG recordings from 33 participants performing a perceptual decision-making task in dynamic, continuously evolving environments, totaling 197 recordings and about 78.6 hours. Data were downsampled to 100 Hz and re-referenced to the average of the left and right mastoids, with 62 EEG channels (including a C4_C3 lateralized readiness potential channel) and 2 EOG channels. This dataset is a BIDS EEG derivative converted from the original SPM12 files deposited on Dryad (Ruesseler et al., doi:10.5061/dryad.02v6wwq6b) and described in Ruesseler et al., eLife 2023 (doi:10.7554/eLife.82823).",
+  "methods_description": "Upstream SPM12 .mat/.dat recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They contain 62 EEG channels (including C4_C3_LRP) and 2 EOG channels (VEOG, HEOG) in microvolts. The recordings were converted losslessly to BrainVision float32 BIDS EEG derivatives.",
+  "license": "CC0-1.0",
+  "dataset_type": "derivative",
   "authors": {
     "Yiu Hong Lui": {},
     "Jill X. O'Reilly": {},
-    "Christopher Summerfield": {}
+    "Christopher Summerfield": {},
+    "Maria Ruesseler": {},
+    "Lilian Weber": {},
+    "Tom Marshall": {
+      "orcid": "0000-0001-6628-0218",
+      "affiliations": [
+        {
+          "name": "University of Birmingham",
+          "identifier": "https://ror.org/03angcq70",
+          "scheme": "ROR"
+        }
+      ]
+    },
+    "Jill O'Reilly": {},
+    "Laurence Hunt": {
+      "orcid": "0000-0002-8393-8533",
+      "affiliations": [
+        {
+          "name": "University of Oxford",
+          "identifier": "https://ror.org/052gg0110",
+          "scheme": "ROR"
+        }
+      ]
+    }
   },
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "perceptual decision-making"
+    },
+    {
+      "term": "dynamic environments"
+    },
+    {
+      "term": "preprocessed data"
+    },
+    {
+      "term": "mastoid reference"
+    },
+    {
+      "term": "EOG"
+    },
+    {
+      "term": "lateralized readiness potential"
+    },
+    {
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    }
+  ],
   "related_identifiers": [
     {
       "identifier": "10.5061/dryad.02v6wwq6b",
@@ -28,14 +84,11 @@
       "relation_type": "IsDescribedBy"
     }
   ],
-  "title": "LMRM preprocessed EEG for perceptual decision-making (Lui et al., eLife 2023)",
-  "license": "CC0-1.0",
-  "dataset_type": "derivative",
   "resource_type_general": "Dataset",
+  "resource_type_specific": "EEG Dataset",
   "modalities": [
     "eeg"
   ],
-  "resource_type_specific": "EEG Dataset",
   "sizes": [
     "6.74 GB (396 files)"
   ],
@@ -48,31 +101,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "description": "Preprocessed EEG recordings from a perceptual decision-making study in dynamic, continuously evolving environments, converted to BIDS derivatives. The data comprise 197 recordings from 33 participants, downsampled to 100 Hz and re-referenced to the average of the left and right mastoids. Each recording has 62 EEG channels and 2 EOG channels. The source data are from Dryad and are described in an eLife publication.",
-  "methods_description": "Upstream SPM12 recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They were then converted losslessly to BrainVision float32 format in BIDS. The 62 EEG channels include C4_C3_LRP, and the 2 EOG channels (VEOG, HEOG) are in microvolts.",
-  "keywords": [
-    {
-      "term": "EEG"
-    },
-    {
-      "term": "perceptual decision-making"
-    },
-    {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
-    },
-    {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
-    },
-    {
-      "term": "preprocessed data"
-    },
-    {
-      "term": "mastoid reference"
-    }
-  ],
-  "source_hash": "6bd2337cc9435dff6318ee9e91d316ff9411ae691c2142acfb4e61daa051e4ff"
+  "source_hash": "49b3d1bf0afc2b6af68f0772ca6b4e668534c53a5f894ac46a57cd5589d88af1"
 }
