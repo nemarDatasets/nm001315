@@ -1,9 +1,9 @@
 {
   "version": "2.0",
   "pipeline_stage": "enriched",
-  "title": "LMRM preprocessed EEG for perceptual decision-making (Lui et al., eLife 2023)",
-  "description": "Preprocessed EEG recordings from 33 participants performing a perceptual decision-making task in dynamic, continuously evolving environments, totaling 197 recordings and about 78.6 hours. Data were downsampled to 100 Hz and re-referenced to the average of the left and right mastoids, with 62 EEG channels (including a C4_C3 lateralized readiness potential channel) and 2 EOG channels. This dataset is a BIDS EEG derivative converted from the original SPM12 files deposited on Dryad (Ruesseler et al., doi:10.5061/dryad.02v6wwq6b) and described in Ruesseler et al., eLife 2023 (doi:10.7554/eLife.82823).",
-  "methods_description": "Upstream SPM12 .mat/.dat recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They contain 62 EEG channels (including C4_C3_LRP) and 2 EOG channels (VEOG, HEOG) in microvolts. The recordings were converted losslessly to BrainVision float32 BIDS EEG derivatives.",
+  "title": "Decision-making in dynamic, continuously evolving environments: Quantifying the flexibility of human choice",
+  "description": "A BIDS EEG derivative dataset of preprocessed recordings from a study of human decision-making in dynamic, continuously evolving environments, quantifying the flexibility of choice. It contains 197 recordings from 33 participants, downsampled to 100 Hz and re-referenced to the average of the left and right mastoids, with 62 EEG and 2 EOG channels. The recordings were converted from SPM12 format to BrainVision format.",
+  "methods_description": "Upstream SPM12 .mat/.dat recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They contain 62 EEG channels (including C4_C3_LRP) and 2 EOG channels (VEOG, HEOG) in microvolts. The recordings were converted to BrainVision float32 BIDS EEG derivatives, and automated NeuralReport QC outputs were generated.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,30 +36,31 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
-      "term": "perceptual decision-making"
+      "term": "Decision Making",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+    },
+    {
+      "term": "EEG"
     },
     {
       "term": "dynamic environments"
     },
     {
-      "term": "preprocessed data"
-    },
-    {
-      "term": "mastoid reference"
-    },
-    {
-      "term": "EOG"
+      "term": "choice flexibility"
     },
     {
       "term": "lateralized readiness potential"
     },
     {
-      "term": "Decision Making",
-      "subject_scheme": "MeSH",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
+      "term": "decision-making task"
     }
   ],
   "related_identifiers": [
@@ -101,5 +102,5 @@
     ".vhdr",
     ".vmrk"
   ],
-  "source_hash": "49b3d1bf0afc2b6af68f0772ca6b4e668534c53a5f894ac46a57cd5589d88af1"
+  "source_hash": "b496709b3de1a791eba93d7145e018665d969c914f83d3321cc60ec8e2f38df6"
 }
