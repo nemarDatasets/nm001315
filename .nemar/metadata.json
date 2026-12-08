@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "enriched",
   "title": "Decision-making in dynamic, continuously evolving environments: Quantifying the flexibility of human choice",
-  "description": "A BIDS EEG derivative dataset of preprocessed recordings from a study of human decision-making in dynamic, continuously evolving environments, quantifying the flexibility of choice. It contains 197 recordings from 33 participants, downsampled to 100 Hz and re-referenced to the average of the left and right mastoids, with 62 EEG and 2 EOG channels. The recordings were converted from SPM12 format to BrainVision format.",
-  "methods_description": "Upstream SPM12 .mat/.dat recordings were downsampled to 100 Hz and re-referenced to the left/right mastoid average. They contain 62 EEG channels (including C4_C3_LRP) and 2 EOG channels (VEOG, HEOG) in microvolts. The recordings were converted to BrainVision float32 BIDS EEG derivatives, and automated NeuralReport QC outputs were generated.",
+  "description": "Preprocessed EEG recordings from 33 participants performing decision-making tasks in dynamic, continuously evolving environments, used to quantify the flexibility of human choice. The data are SPM12 recordings downsampled to 100 Hz and re-referenced to the left/right mastoid average, converted to BIDS EEG derivatives in BrainVision format. They comprise 197 recordings (about 78.6 hours) with 62 EEG channels and 2 EOG channels (VEOG, HEOG). Derived from the Dryad dataset doi:10.5061/dryad.02v6wwq6b and described in the associated eLife publication (doi:10.7554/eLife.82823).",
+  "methods_description": "Upstream preprocessed SPM12 .mat/.dat recordings (100 Hz, left/right mastoid average reference, 62 EEG channels including C4_C3_LRP and 2 EOG channels in microvolts) were converted to BrainVision float32 BIDS EEG derivatives. Automated NeuralReport QC outputs were also generated.",
   "license": "CC0-1.0",
   "dataset_type": "derivative",
   "authors": {
@@ -36,19 +36,17 @@
   },
   "keywords": [
     {
-      "term": "Electroencephalography",
-      "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
-      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
+      "term": "EEG"
     },
     {
       "term": "Decision Making",
       "subject_scheme": "MeSH",
-      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
       "value_uri": "http://id.nlm.nih.gov/mesh/D003657"
     },
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "dynamic environments"
@@ -57,10 +55,7 @@
       "term": "choice flexibility"
     },
     {
-      "term": "lateralized readiness potential"
-    },
-    {
-      "term": "decision-making task"
+      "term": "preprocessed data"
     }
   ],
   "related_identifiers": [
@@ -100,7 +95,8 @@
     ".md",
     ".tsv",
     ".vhdr",
-    ".vmrk"
+    ".vmrk",
+    ".yml"
   ],
-  "source_hash": "b496709b3de1a791eba93d7145e018665d969c914f83d3321cc60ec8e2f38df6"
+  "source_hash": "aa434065a3976d10bf9966c84370d7e71c676e1280c63dc5e595c1f3d6013634"
 }
