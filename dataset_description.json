@@ -29,5 +29,6 @@
   "EthicsApprovals": [
     "Human subjects: All participants gave written consent prior to taking part in the study. The study was approved by the University of Oxford local ethics committee (CUREC R60298)."
   ],
-  "Version": "1.0.2"
+  "Version": "1.0.2",
+  "DatasetDOI": "10.82901/nemar.nm001315"
 }
